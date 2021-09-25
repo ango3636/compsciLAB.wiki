@@ -66,5 +66,6 @@ while play_again:
     elif play_again == 'N' or play_again == 'n':
         break
     else:
-        play_again = input("Do you want to play again? Y to continue, N to quit ")!
+        play_again = input("Do you want to play again? Y to continue, N to quit ")
+
 [](https://raw.githubusercontent.com/ango3636/compsciLAB/main/assignment%203/screenshots/Screen%20Shot%202021-09-24%20at%206.12.19%20PM.png)
