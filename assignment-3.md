@@ -21,7 +21,6 @@ print('Welcome to the Flarsheim Guesser!')
 print()
 print('Please think of a number between and including 1 and 100.')
 
-
 remain3 = int(input('What is the remainder when your number is divided by 3 ? '))
 
 while remain3 <0 or remain3 >2:
