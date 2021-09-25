@@ -13,3 +13,5 @@
 ### ERROR HANDLING:
 ### - if they enter a number larger than 2 or less than 0 for the remainder of 3, then ask them again to input a valid number
 ### - if they don't enter yes or no, keep asking the question if they want to play again
+
+![](https://raw.githubusercontent.com/ango3636/compsciLAB/main/assignment%203/screenshots/Screen%20Shot%202021-09-24%20at%206.12.19%20PM.png)
