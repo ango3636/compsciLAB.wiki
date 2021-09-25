@@ -15,3 +15,5 @@
 ### - if they don't enter yes or no, keep asking the question if they want to play again
 
 ![](https://raw.githubusercontent.com/ango3636/compsciLAB/main/assignment%203/screenshots/Screen%20Shot%202021-09-24%20at%206.12.19%20PM.png)
+
+![](file:///Users/amyngo/Desktop/Screen%20Shot%202021-09-24%20at%209.25.46%20PM.png)
