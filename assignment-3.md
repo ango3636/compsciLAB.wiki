@@ -16,4 +16,3 @@
 
 ![](https://raw.githubusercontent.com/ango3636/compsciLAB/main/assignment%203/screenshots/Screen%20Shot%202021-09-24%20at%206.12.19%20PM.png)
 
-![](https://drive.google.com/file/d/1XjmoZ_Q5kelit7BIUT8aZ83JnA2433aO/view?usp=sharing)
