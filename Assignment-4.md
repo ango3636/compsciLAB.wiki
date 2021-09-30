@@ -14,4 +14,11 @@
 ####      7. you have the option to restart the game or quit.
 ## 
 ## ERROR HANDLING:
-###      - 
+####      - if the user enters a number less than 1 or greater than 100 for their chip input, warn them to input a valid number
+####      - if the player gets to wager again, they have to put a number that is within their new bank after their win or loss
+####      - when the player wants to play again, they have to put Y/YES/N/NO, if not, they will be asked the question again
+
+![](https://github.com/ango3636/compsciLAB/blob/main/assignment%204/screenshots/lab%204%20output%20pt%201.png)
+![](https://github.com/ango3636/compsciLAB/blob/main/assignment%204/screenshots/lab%204%20output%20pt%202.png)
+![](https://github.com/ango3636/compsciLAB/blob/main/assignment%204/screenshots/lab%204%20code%20pt%201.png)
+![](https://github.com/ango3636/compsciLAB/blob/main/assignment%204/screenshots/lab%204%20code%20pt%202.png)
