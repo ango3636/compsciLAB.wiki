@@ -14,3 +14,7 @@
  
 ## ERROR HANDLING:
 #### - if the user enters an invalid entry for the menu options
+
+![](https://github.com/ango3636/compsciLAB/blob/main/assignment%206/screenshots/lab%206%20code%201.png)
+![](https://github.com/ango3636/compsciLAB/blob/main/assignment%206/screenshots/lab%206%20code%202.png)
+![](https://github.com/ango3636/compsciLAB/blob/main/assignment%206/screenshots/lab%206%20output.png)
