@@ -9,7 +9,7 @@
 #### 1. ask the user what number miles per gallon they are looking for in a vehicle
 #### 2. ask the user what file they would like to open
 #### 3. ask the user what file they would like to output to
-#### 4. display what vehicles have this mpg
+#### 4. create file with the vehicles with the user's mpg
  
 ## ERROR HANDLING:
 #### - if the user enters an a file that does not exist
