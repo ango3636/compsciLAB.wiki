@@ -15,3 +15,8 @@
 #### - if the user enters an a file that does not exist
 #### - if the user enters an invalid file name to output to
 #### - if the user does not enter a valid number for the mpg
+
+![](https://github.com/ango3636/compsciLAB/blob/main/assignment%207/screenshots/lab%207%20code.png)
+![](https://github.com/ango3636/compsciLAB/blob/main/assignment%207/screenshots/lab%207%20out%201.png)
+![](https://github.com/ango3636/compsciLAB/blob/main/assignment%207/screenshots/lab%207%20out%202.png)
+![](https://github.com/ango3636/compsciLAB/blob/main/assignment%207/screenshots/lab%207%20out%203.png)
