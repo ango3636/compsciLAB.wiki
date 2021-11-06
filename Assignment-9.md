@@ -15,3 +15,6 @@
 ## ERROR HANDLING:
 #### - if the user inputs an invalid name
 #### - if the user inputs an invalid offense name
+
+![](https://github.com/ango3636/compsciLAB/blob/main/assignment%209/screenshots/lab%209%20code.png)
+![](https://github.com/ango3636/compsciLAB/blob/main/assignment%209/screenshots/lab%209%20out.png)
